@@ -19,7 +19,7 @@
                     "numinlets": 1,
                     "numoutlets": 0,
                     "patching_rect": [ 1162.0, 1057.6086956521738, 371.0, 47.0 ],
-                    "text": "Youtubr video\n\nhttps://youtu.be/DE1_UvA4_FI?si=HoU4ijtZDKsXypef"
+                    "text": "Youtube video\n\nhttps://youtu.be/DE1_UvA4_FI?si=HoU4ijtZDKsXypef"
                 }
             },
             {
@@ -247,7 +247,7 @@
                     "presentation": 1,
                     "presentation_linecount": 2,
                     "presentation_rect": [ 690.6666666666666, 908.3333333333334, 116.0, 30.0 ],
-                    "text": "Decay wet mix",
+                    "text": "Delay wet mix",
                     "textcolor": [ 1.0, 0.7098039215686275, 0.19607843137254902, 1.0 ]
                 }
             },
