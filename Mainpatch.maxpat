@@ -13,16 +13,137 @@
         "boxes": [
             {
                 "box": {
+                    "id": "obj-147",
+                    "linecount": 3,
+                    "maxclass": "comment",
+                    "numinlets": 1,
+                    "numoutlets": 0,
+                    "patching_rect": [ 1162.0, 1057.6086956521738, 371.0, 47.0 ],
+                    "text": "Youtubr video\n\nhttps://youtu.be/DE1_UvA4_FI?si=HoU4ijtZDKsXypef"
+                }
+            },
+            {
+                "box": {
+                    "id": "obj-146",
+                    "linecount": 14,
+                    "maxclass": "comment",
+                    "numinlets": 1,
+                    "numoutlets": 0,
+                    "patching_rect": [ 600.2608695652174, 1057.6086956521738, 527.1739130434783, 208.0 ],
+                    "text": "other references\n\nhttps://cymatics.fm/blogs/production/fm-synthesis?srsltid=AY6E960LvB4BMDOr2fcCvDlSOjgmc9W4nNjjia9sW7t9YgpMKt1hs3lU\n\nhttps://theproaudiofiles.com/the-fundamentals-of-am-synthesis/\n\nhttps://docs.cycling74.com/legacy/max7/tutorials/05_mspbasicchapter03\n\nhttps://cycling74.com/tutorials/synth-building-with-maxmsp-introduction\n\nhttps://cycling74.com/articles/synth-building-with-maxmsp-introduction\n\n\n"
+                }
+            },
+            {
+                "box": {
+                    "id": "obj-145",
+                    "linecount": 12,
+                    "maxclass": "comment",
+                    "numinlets": 1,
+                    "numoutlets": 0,
+                    "patching_rect": [ 133.0, 1057.6086956521738, 423.9130434782609, 167.0 ],
+                    "text": "Youtube channels and videos I used as Inspiration for this project\n\nhttps://www.youtube.com/@p__meyer\n\n\nhttps://www.youtube.com/watch?v=XLyrEKX4Q2g\n\n\nhttps://www.youtube.com/watch?v=h4cPzVjC8Z8\n\n\nhttps://www.youtube.com/@thrly"
+                }
+            },
+            {
+                "box": {
+                    "id": "obj-144",
+                    "linecount": 2,
+                    "maxclass": "comment",
+                    "numinlets": 1,
+                    "numoutlets": 0,
+                    "patching_rect": [ 467.0, 1445.0, 150.0, 33.0 ],
+                    "text": "only used for presentation mode"
+                }
+            },
+            {
+                "box": {
+                    "id": "obj-143",
+                    "linecount": 2,
+                    "maxclass": "comment",
+                    "numinlets": 1,
+                    "numoutlets": 0,
+                    "patching_rect": [ 1856.0, 253.0, 150.0, 33.0 ],
+                    "text": "Fm synthesizer design used for music mode"
+                }
+            },
+            {
+                "box": {
+                    "id": "obj-142",
+                    "linecount": 4,
+                    "maxclass": "comment",
+                    "numinlets": 1,
+                    "numoutlets": 0,
+                    "patching_rect": [ 1704.0, 636.9565217391304, 150.0, 60.0 ],
+                    "text": "all volume controls are sent here where they go through the effects and to a master volume control"
+                }
+            },
+            {
+                "box": {
+                    "id": "obj-141",
+                    "linecount": 2,
+                    "maxclass": "comment",
+                    "numinlets": 1,
+                    "numoutlets": 0,
+                    "patching_rect": [ 92.0, 792.5, 153.0, 33.0 ],
+                    "text": "volume control for ambient mode"
+                }
+            },
+            {
+                "box": {
+                    "id": "obj-140",
+                    "linecount": 6,
+                    "maxclass": "comment",
+                    "numinlets": 1,
+                    "numoutlets": 0,
+                    "patching_rect": [ 559.1304347826087, 636.9565217391304, 150.0, 87.0 ],
+                    "text": "3 adsr controls and 3 volume controls for each oscillator used in the AM synthesizer design these are added together to produce the final wave"
+                }
+            },
+            {
+                "box": {
+                    "id": "obj-139",
+                    "linecount": 4,
+                    "maxclass": "comment",
+                    "numinlets": 1,
+                    "numoutlets": 0,
+                    "patching_rect": [ 447.0, 123.0, 234.0, 60.0 ],
+                    "text": "t object sends the note being played to two + objects, this creates 3 seperate notes allowing for chords to be played or an octave effect"
+                }
+            },
+            {
+                "box": {
+                    "id": "obj-134",
+                    "linecount": 7,
+                    "maxclass": "comment",
+                    "numinlets": 1,
+                    "numoutlets": 0,
+                    "patching_rect": [ 1042.0, 40.5, 153.0, 100.0 ],
+                    "text": "these number objects are connected to the metro and the counter, allowing for the speed of the arpeggiator and the number of notes it plays to be altered"
+                }
+            },
+            {
+                "box": {
+                    "id": "obj-89",
+                    "linecount": 4,
+                    "maxclass": "comment",
+                    "numinlets": 1,
+                    "numoutlets": 0,
+                    "patching_rect": [ 1350.0, 104.0, 152.0, 60.0 ],
+                    "text": "flonum boxes allow for notes to be set and changed so that the music played can be customised"
+                }
+            },
+            {
+                "box": {
                     "fontname": "OCR A Std",
                     "fontsize": 24.0,
                     "id": "obj-138",
                     "maxclass": "comment",
                     "numinlets": 1,
                     "numoutlets": 0,
-                    "patching_rect": [ 706.0, 1136.0, 405.0, 30.0 ],
+                    "patching_rect": [ 227.0, 1552.0, 405.0, 30.0 ],
                     "presentation": 1,
                     "presentation_linecount": 2,
-                    "presentation_rect": [ 41.553191489361694, 67.0, 148.3766330720418, 54.0 ],
+                    "presentation_rect": [ 41.553191489361694, 67.0, 164.0, 54.0 ],
                     "text": "ONE-SHOT MODE ",
                     "textcolor": [ 0.0, 0.8549019607843137, 0.2823529411764706, 1.0 ]
                 }
@@ -35,9 +156,9 @@
                     "maxclass": "comment",
                     "numinlets": 1,
                     "numoutlets": 0,
-                    "patching_rect": [ 691.0, 1121.0, 405.0, 30.0 ],
+                    "patching_rect": [ 212.0, 1537.0, 405.0, 30.0 ],
                     "presentation": 1,
-                    "presentation_rect": [ 885.6666666666667, 70.33333333333333, 234.24468085106383, 30.0 ],
+                    "presentation_rect": [ 885.6666666666667, 70.33333333333333, 250.0, 30.0 ],
                     "text": "AMBIENCE MODE ",
                     "textcolor": [ 0.42745098039215684, 0.8431372549019608, 1.0, 1.0 ]
                 }
@@ -50,7 +171,7 @@
                     "maxclass": "comment",
                     "numinlets": 1,
                     "numoutlets": 0,
-                    "patching_rect": [ 676.0, 1106.0, 405.0, 30.0 ],
+                    "patching_rect": [ 197.0, 1522.0, 405.0, 30.0 ],
                     "presentation": 1,
                     "presentation_rect": [ 842.3333333333333, 408.33333333333337, 234.24468085106383, 30.0 ],
                     "text": "MUSIC MODE ",
@@ -65,9 +186,9 @@
                     "maxclass": "comment",
                     "numinlets": 1,
                     "numoutlets": 0,
-                    "patching_rect": [ 661.0, 1091.0, 405.0, 30.0 ],
+                    "patching_rect": [ 182.0, 1507.0, 405.0, 30.0 ],
                     "presentation": 1,
-                    "presentation_rect": [ 245.66666666666666, 770.0, 49.82269503546098, 30.0 ],
+                    "presentation_rect": [ 245.66666666666666, 770.0, 60.0, 30.0 ],
                     "text": "FX ",
                     "textcolor": [ 1.0, 0.7098039215686275, 0.19607843137254902, 1.0 ]
                 }
@@ -79,7 +200,7 @@
                     "maxclass": "comment",
                     "numinlets": 1,
                     "numoutlets": 0,
-                    "patching_rect": [ 695.2173913043478, 1175.0, 209.0, 18.0 ],
+                    "patching_rect": [ 216.0, 1591.0, 209.0, 18.0 ],
                     "presentation": 1,
                     "presentation_linecount": 2,
                     "presentation_rect": [ 245.66666666666666, 868.3333333333334, 49.82269503546098, 30.0 ],
@@ -94,7 +215,7 @@
                     "maxclass": "comment",
                     "numinlets": 1,
                     "numoutlets": 0,
-                    "patching_rect": [ 680.2173913043478, 1160.0, 209.0, 18.0 ],
+                    "patching_rect": [ 201.0, 1576.0, 209.0, 18.0 ],
                     "presentation": 1,
                     "presentation_rect": [ 310.66666666666663, 873.3333333333334, 51.0, 18.0 ],
                     "text": "time",
@@ -108,7 +229,7 @@
                     "maxclass": "comment",
                     "numinlets": 1,
                     "numoutlets": 0,
-                    "patching_rect": [ 665.2173913043478, 1145.0, 209.0, 18.0 ],
+                    "patching_rect": [ 186.0, 1561.0, 209.0, 18.0 ],
                     "presentation": 1,
                     "presentation_rect": [ 682.3333333333334, 983.3333333333334, 123.64539007092208, 18.0 ],
                     "text": "master volume",
@@ -122,7 +243,7 @@
                     "maxclass": "comment",
                     "numinlets": 1,
                     "numoutlets": 0,
-                    "patching_rect": [ 652.782608695652, 1116.0, 223.0, 18.0 ],
+                    "patching_rect": [ 174.0, 1532.0, 223.0, 18.0 ],
                     "presentation": 1,
                     "presentation_linecount": 2,
                     "presentation_rect": [ 690.6666666666666, 908.3333333333334, 116.0, 30.0 ],
@@ -137,7 +258,7 @@
                     "maxclass": "comment",
                     "numinlets": 1,
                     "numoutlets": 0,
-                    "patching_rect": [ 646.0, 1076.0, 223.0, 18.0 ],
+                    "patching_rect": [ 167.0, 1492.0, 223.0, 18.0 ],
                     "presentation": 1,
                     "presentation_linecount": 2,
                     "presentation_rect": [ 682.3333333333334, 815.0, 116.0, 30.0 ],
@@ -152,7 +273,7 @@
                     "maxclass": "comment",
                     "numinlets": 1,
                     "numoutlets": 0,
-                    "patching_rect": [ 454.0, 1192.0, 224.0, 18.0 ],
+                    "patching_rect": [ 201.0, 1605.0, 224.0, 18.0 ],
                     "presentation": 1,
                     "presentation_rect": [ 247.33333333333331, 653.3333333333334, 831.0070921985816, 18.0 ],
                     "text": " notes",
@@ -166,7 +287,7 @@
                     "maxclass": "comment",
                     "numinlets": 1,
                     "numoutlets": 0,
-                    "patching_rect": [ 439.0, 1177.0, 224.0, 18.0 ],
+                    "patching_rect": [ 186.0, 1590.0, 224.0, 18.0 ],
                     "presentation": 1,
                     "presentation_rect": [ 247.33333333333331, 501.6666666666667, 69.0, 18.0 ],
                     "text": "presets",
@@ -180,7 +301,7 @@
                     "maxclass": "comment",
                     "numinlets": 1,
                     "numoutlets": 0,
-                    "patching_rect": [ 671.0, 1042.0, 198.0, 18.0 ],
+                    "patching_rect": [ 192.0, 1458.0, 198.0, 18.0 ],
                     "presentation": 1,
                     "presentation_rect": [ 874.0, 535.0, 192.0, 18.0 ],
                     "text": "volume",
@@ -194,7 +315,7 @@
                     "maxclass": "comment",
                     "numinlets": 1,
                     "numoutlets": 0,
-                    "patching_rect": [ 655.0, 1183.0, 268.0, 18.0 ],
+                    "patching_rect": [ 176.0, 1599.0, 268.0, 18.0 ],
                     "presentation": 1,
                     "presentation_rect": [ 669.0, 535.0, 188.0, 18.0 ],
                     "text": "attack decay release",
@@ -210,7 +331,7 @@
                     "maxclass": "comment",
                     "numinlets": 1,
                     "numoutlets": 0,
-                    "patching_rect": [ 264.0, 1134.0, 192.0, 18.0 ],
+                    "patching_rect": [ 180.0, 1535.0, 192.0, 18.0 ],
                     "presentation": 1,
                     "presentation_rect": [ 35.40425531914895, 482.6666666666667, 65.0, 18.0 ],
                     "text": "volume",
@@ -224,7 +345,7 @@
                     "maxclass": "comment",
                     "numinlets": 1,
                     "numoutlets": 0,
-                    "patching_rect": [ 424.0, 1162.0, 224.0, 18.0 ],
+                    "patching_rect": [ 340.0, 1563.0, 224.0, 18.0 ],
                     "presentation": 1,
                     "presentation_linecount": 3,
                     "presentation_rect": [ 529.0, 475.0, 69.0, 42.0 ],
@@ -239,7 +360,7 @@
                     "maxclass": "comment",
                     "numinlets": 1,
                     "numoutlets": 0,
-                    "patching_rect": [ 363.0, 1157.0, 200.0, 18.0 ],
+                    "patching_rect": [ 279.0, 1558.0, 200.0, 18.0 ],
                     "presentation": 1,
                     "presentation_rect": [ 464.0, 498.33333333333337, 56.0, 18.0 ],
                     "text": "speed",
@@ -253,7 +374,7 @@
                     "maxclass": "live.comment",
                     "numinlets": 1,
                     "numoutlets": 0,
-                    "patching_rect": [ 261.5, 1058.0, 220.0, 16.0 ],
+                    "patching_rect": [ 178.0, 1459.0, 220.0, 16.0 ],
                     "presentation": 1,
                     "presentation_linecount": 2,
                     "presentation_rect": [ 420.6666666666667, 476.6666666666667, 32.0, 25.0 ],
@@ -274,7 +395,7 @@
                     "maxclass": "comment",
                     "numinlets": 1,
                     "numoutlets": 0,
-                    "patching_rect": [ 722.0, 1279.0, 207.0, 18.0 ],
+                    "patching_rect": [ 376.0, 1513.0, 207.0, 18.0 ],
                     "presentation": 1,
                     "presentation_rect": [ 870.6666666666667, 330.3333333333333, 91.0, 18.0 ],
                     "text": "wave 3 ",
@@ -288,7 +409,7 @@
                     "maxclass": "comment",
                     "numinlets": 1,
                     "numoutlets": 0,
-                    "patching_rect": [ 721.0, 1247.0, 192.0, 18.0 ],
+                    "patching_rect": [ 242.0, 1663.0, 192.0, 18.0 ],
                     "presentation": 1,
                     "presentation_rect": [ 607.3333333333333, 330.3333333333333, 71.0, 18.0 ],
                     "text": "wave 2",
@@ -302,7 +423,7 @@
                     "maxclass": "comment",
                     "numinlets": 1,
                     "numoutlets": 0,
-                    "patching_rect": [ 491.30434782608694, 1239.0, 192.0, 18.0 ],
+                    "patching_rect": [ 238.0, 1652.0, 192.0, 18.0 ],
                     "presentation": 1,
                     "presentation_rect": [ 342.3333333333333, 330.3333333333333, 70.0, 18.0 ],
                     "text": "wave 1",
@@ -330,7 +451,7 @@
                     "maxclass": "comment",
                     "numinlets": 1,
                     "numoutlets": 0,
-                    "patching_rect": [ 264.0, 1083.913043478261, 215.0, 18.0 ],
+                    "patching_rect": [ 180.0, 1485.0, 215.0, 18.0 ],
                     "presentation": 1,
                     "presentation_rect": [ 257.3333333333333, 107.0, 70.0, 18.0 ],
                     "text": "note 2",
@@ -344,7 +465,7 @@
                     "maxclass": "comment",
                     "numinlets": 1,
                     "numoutlets": 0,
-                    "patching_rect": [ 226.0, 1156.0, 215.0, 18.0 ],
+                    "patching_rect": [ 142.0, 1557.0, 215.0, 18.0 ],
                     "presentation": 1,
                     "presentation_rect": [ 255.66666666666666, 55.33333333333333, 73.0, 18.0 ],
                     "text": "note 1",
@@ -358,7 +479,7 @@
                     "maxclass": "comment",
                     "numinlets": 1,
                     "numoutlets": 0,
-                    "patching_rect": [ 248.0, 1107.0, 216.0, 18.0 ],
+                    "patching_rect": [ 164.0, 1508.0, 216.0, 18.0 ],
                     "presentation": 1,
                     "presentation_rect": [ 342.3333333333333, 55.33333333333333, 100.0, 18.0 ],
                     "text": "presets",
@@ -372,7 +493,7 @@
                     "maxclass": "comment",
                     "numinlets": 1,
                     "numoutlets": 0,
-                    "patching_rect": [ 63.0, 1198.0, 230.0, 18.0 ],
+                    "patching_rect": [ 205.0, 1596.0, 230.0, 18.0 ],
                     "presentation": 1,
                     "presentation_rect": [ 134.66666666666666, 426.6666666666667, 55.26315789473684, 18.0 ],
                     "text": "pitch",
@@ -386,7 +507,7 @@
                     "maxclass": "comment",
                     "numinlets": 1,
                     "numoutlets": 0,
-                    "patching_rect": [ 48.0, 1183.0, 225.0, 18.0 ],
+                    "patching_rect": [ 190.0, 1581.0, 225.0, 18.0 ],
                     "presentation": 1,
                     "presentation_rect": [ 128.0, 340.0, 78.0, 18.0 ],
                     "text": "duration",
@@ -400,7 +521,7 @@
                     "maxclass": "comment",
                     "numinlets": 1,
                     "numoutlets": 0,
-                    "patching_rect": [ 48.0, 1183.0, 178.0, 18.0 ],
+                    "patching_rect": [ 190.0, 1581.0, 178.0, 18.0 ],
                     "presentation": 1,
                     "presentation_rect": [ 85.13437849944009, 287.74132138857766, 66.0, 18.0 ],
                     "text": "on",
@@ -414,7 +535,7 @@
                     "maxclass": "comment",
                     "numinlets": 1,
                     "numoutlets": 0,
-                    "patching_rect": [ 48.0, 1183.0, 205.0, 18.0 ],
+                    "patching_rect": [ 190.0, 1581.0, 205.0, 18.0 ],
                     "presentation": 1,
                     "presentation_rect": [ 42.5531914893617, 221.33333333333334, 114.0, 18.0 ],
                     "text": "wave type",
@@ -431,7 +552,7 @@
                     "maxclass": "comment",
                     "numinlets": 1,
                     "numoutlets": 0,
-                    "patching_rect": [ 33.0, 1168.0, 218.0, 18.0 ],
+                    "patching_rect": [ 175.0, 1566.0, 218.0, 18.0 ],
                     "presentation": 1,
                     "presentation_rect": [ 42.5531914893617, 167.33333333333337, 83.0, 18.0 ],
                     "style": "rnbodefault",
@@ -575,6 +696,17 @@
                         "classnamespace": "box",
                         "rect": [ 34.0, 62.0, 1212.0, 704.0 ],
                         "boxes": [
+                            {
+                                "box": {
+                                    "id": "obj-2",
+                                    "linecount": 6,
+                                    "maxclass": "comment",
+                                    "numinlets": 1,
+                                    "numoutlets": 0,
+                                    "patching_rect": [ 297.0, 396.0, 150.0, 87.0 ],
+                                    "text": "simple reverb design created by passing a signal through multiple small delays , when added together these simulate the sound of reverb"
+                                }
+                            },
                             {
                                 "box": {
                                     "format": 6,
@@ -964,9 +1096,19 @@
                             "modernui": 1
                         },
                         "classnamespace": "box",
-                        "rect": [ 34.0, 62.0, 815.0, 704.0 ],
-                        "visible": 1,
+                        "rect": [ 34.0, 62.0, 1212.0, 704.0 ],
                         "boxes": [
+                            {
+                                "box": {
+                                    "id": "obj-6",
+                                    "linecount": 5,
+                                    "maxclass": "comment",
+                                    "numinlets": 1,
+                                    "numoutlets": 0,
+                                    "patching_rect": [ 205.0, 185.5, 150.0, 74.0 ],
+                                    "text": "this patch delays the signal coming in and allows it to be played back later to create a delay effect"
+                                }
+                            },
                             {
                                 "box": {
                                     "comment": "",
@@ -1262,6 +1404,38 @@
                         "classnamespace": "box",
                         "rect": [ 34.0, 62.0, 1212.0, 704.0 ],
                         "boxes": [
+                            {
+                                "box": {
+                                    "id": "obj-8",
+                                    "linecount": 2,
+                                    "maxclass": "comment",
+                                    "numinlets": 1,
+                                    "numoutlets": 0,
+                                    "patching_rect": [ 246.0, 223.0, 150.0, 33.0 ],
+                                    "text": "counter  object counts the bangs from 1 16, "
+                                }
+                            },
+                            {
+                                "box": {
+                                    "id": "obj-7",
+                                    "linecount": 3,
+                                    "maxclass": "comment",
+                                    "numinlets": 1,
+                                    "numoutlets": 0,
+                                    "patching_rect": [ 246.0, 144.0, 150.0, 47.0 ],
+                                    "text": "the metro object outputs a bang message at intervals set by the timer"
+                                }
+                            },
+                            {
+                                "box": {
+                                    "id": "obj-1",
+                                    "maxclass": "comment",
+                                    "numinlets": 1,
+                                    "numoutlets": 0,
+                                    "patching_rect": [ 190.0, 58.0, 150.0, 20.0 ],
+                                    "text": "simple arpegiattor design"
+                                }
+                            },
                             {
                                 "box": {
                                     "id": "obj-6",
@@ -1590,6 +1764,39 @@
                         "classnamespace": "box",
                         "rect": [ 34.0, 62.0, 1212.0, 704.0 ],
                         "boxes": [
+                            {
+                                "box": {
+                                    "id": "obj-6",
+                                    "linecount": 3,
+                                    "maxclass": "comment",
+                                    "numinlets": 1,
+                                    "numoutlets": 0,
+                                    "patching_rect": [ 59.0, 325.0, 150.0, 47.0 ],
+                                    "text": "selector allows for the type of wave used to be changed"
+                                }
+                            },
+                            {
+                                "box": {
+                                    "id": "obj-4",
+                                    "linecount": 3,
+                                    "maxclass": "comment",
+                                    "numinlets": 1,
+                                    "numoutlets": 0,
+                                    "patching_rect": [ 648.0, 116.0, 150.0, 47.0 ],
+                                    "text": "note is passed to an adsr allowing attack decay and release to be controlled"
+                                }
+                            },
+                            {
+                                "box": {
+                                    "id": "obj-3",
+                                    "linecount": 2,
+                                    "maxclass": "comment",
+                                    "numinlets": 1,
+                                    "numoutlets": 0,
+                                    "patching_rect": [ 246.0, 54.74000000000001, 150.0, 33.0 ],
+                                    "text": "mtof converts the midi note to a frequency "
+                                }
+                            },
                             {
                                 "box": {
                                     "comment": "",
@@ -3301,6 +3508,50 @@
                         "boxes": [
                             {
                                 "box": {
+                                    "id": "obj-10",
+                                    "linecount": 6,
+                                    "maxclass": "comment",
+                                    "numinlets": 1,
+                                    "numoutlets": 0,
+                                    "patching_rect": [ 806.0, 334.0, 150.0, 87.0 ],
+                                    "text": "the right side of the patch controls volume sliding from one to zero in a time that is also controlled outside of the patch by dial"
+                                }
+                            },
+                            {
+                                "box": {
+                                    "id": "obj-4",
+                                    "linecount": 6,
+                                    "maxclass": "comment",
+                                    "numinlets": 1,
+                                    "numoutlets": 0,
+                                    "patching_rect": [ 770.0, 487.0, 150.0, 87.0 ],
+                                    "text": "i connect the flonums of the right and left side so that the note could play out without being cut off as they will both be set to the same time"
+                                }
+                            },
+                            {
+                                "box": {
+                                    "id": "obj-3",
+                                    "linecount": 5,
+                                    "maxclass": "comment",
+                                    "numinlets": 1,
+                                    "numoutlets": 0,
+                                    "patching_rect": [ 729.0, 230.11, 150.0, 74.0 ],
+                                    "text": "the left side of thhe patch sets the frequency and causes  it to slide in a ramp, eg. 4000hz slides to 50 hz in 150 ms"
+                                }
+                            },
+                            {
+                                "box": {
+                                    "id": "obj-2",
+                                    "linecount": 6,
+                                    "maxclass": "comment",
+                                    "numinlets": 1,
+                                    "numoutlets": 0,
+                                    "patching_rect": [ 583.0, 86.5, 150.0, 87.0 ],
+                                    "text": "in this mode the bang message is split into 2 messages of 3, the flonum boxes allow for control of the pitch and duration of the note produced"
+                                }
+                            },
+                            {
+                                "box": {
                                     "comment": "",
                                     "id": "obj-8",
                                     "index": 4,
@@ -3846,7 +4097,7 @@
                     "maxclass": "panel",
                     "numinlets": 1,
                     "numoutlets": 0,
-                    "patching_rect": [ 1103.0, 811.0, 128.0, 128.0 ],
+                    "patching_rect": [ 663.0, 1500.0, 128.0, 128.0 ],
                     "presentation": 1,
                     "presentation_rect": [ 27.659574468085108, 52.0, 181.33333333333334, 460.0 ]
                 }
@@ -3857,7 +4108,7 @@
                     "maxclass": "panel",
                     "numinlets": 1,
                     "numoutlets": 0,
-                    "patching_rect": [ 1264.0, 817.0, 128.0, 128.0 ],
+                    "patching_rect": [ 824.0, 1506.0, 128.0, 128.0 ],
                     "presentation": 1,
                     "presentation_rect": [ 229.0, 52.0, 928.9473684210526, 319.7368421052632 ]
                 }
@@ -3868,7 +4119,7 @@
                     "maxclass": "panel",
                     "numinlets": 1,
                     "numoutlets": 0,
-                    "patching_rect": [ 1288.0, 973.913043478261, 128.0, 128.0 ],
+                    "patching_rect": [ 848.0, 1663.0, 128.0, 128.0 ],
                     "presentation": 1,
                     "presentation_rect": [ 229.0, 400.0, 880.0, 305.0 ]
                 }
@@ -3879,7 +4130,7 @@
                     "maxclass": "panel",
                     "numinlets": 1,
                     "numoutlets": 0,
-                    "patching_rect": [ 1103.0, 973.9130434782609, 128.0, 128.0 ],
+                    "patching_rect": [ 663.0, 1663.0, 128.0, 128.0 ],
                     "presentation": 1,
                     "presentation_rect": [ 229.0, 761.6666666666667, 598.3333333333334, 253.0 ]
                 }
